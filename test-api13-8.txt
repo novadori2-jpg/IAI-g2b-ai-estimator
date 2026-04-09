@@ -1,0 +1,35 @@
+﻿<response>
+  <header>
+    <resultCode>00</resultCode>
+    <resultMsg>?뺤긽</resultMsg>
+  </header>
+  <body>
+    <items>
+      <item>
+        <bidNtceNo>R26BK01357544</bidNtceNo>
+        <bidNtceOrd>000</bidNtceOrd>
+        <bidClsfcNo>0</bidClsfcNo>
+        <rbidNo>000</rbidNo>
+        <ntceDivCd>??50001</ntceDivCd>
+        <bidNtceNm>臾댁븞怨듯빆 ?ш컼?곕???諛?湲고?嫄대Ъ 諛⑹닔怨듭궗 媛먮━?⑹뿭</bidNtceNm>
+        <prtcptCnum>1</prtcptCnum>
+        <bidwinnrNm>(二?諛깅몢嫄댁텞?ъ궗臾댁냼</bidwinnrNm>
+        <bidwinnrBizno>2768800740</bidwinnrBizno>
+        <bidwinnrCeoNm>媛뺤뿰??/bidwinnrCeoNm>
+        <bidwinnrAdrs>愿묒＜愿묒뿭???숆뎄 ?숇챸濡?7踰덇만 1 ,3痢?吏?곕룞, ?몃Ⅸ湲몃퉴??</bidwinnrAdrs>
+        <bidwinnrTelNo>062-575-8071</bidwinnrTelNo>
+        <sucsfbidAmt>21000000</sucsfbidAmt>
+        <sucsfbidRate>95.454</sucsfbidRate>
+        <rlOpengDt>2026-02-26 12:00:00</rlOpengDt>
+        <dminsttCd>Z003852</dminsttCd>
+        <dminsttNm>?쒓뎅怨듯빆怨듭궗 ?쒖＜怨듯빆</dminsttNm>
+        <rgstDt>2026-03-10 09:29:09</rgstDt>
+        <fnlSucsfDate>2026-03-10</fnlSucsfDate>
+        <fnlSucsfCorpOfcl></fnlSucsfCorpOfcl>
+      </item>
+    </items>
+    <numOfRows>1</numOfRows>
+    <pageNo>1</pageNo>
+    <totalCount>14095</totalCount>
+  </body>
+</response>

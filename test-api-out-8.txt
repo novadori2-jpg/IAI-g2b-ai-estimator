@@ -1,0 +1,26 @@
+﻿Testing URL: https://apis.data.go.kr/1230000/ad/BidPublicInfoService/?serviceKey=dc4dcd109cd8f3fe15c7b976d4822ceff403390d99801dce9bf43aae7665dcc1&numOfRows=10&pageNo=1&bidNtceNo=R26BK01442144
+--- OP:  Status: 404
+API not found
+
+Testing URL: https://apis.data.go.kr/1230000/ad/BidPublicInfoService/getBidPblancListInfoThng?serviceKey=dc4dcd109cd8f3fe15c7b976d4822ceff403390d99801dce9bf43aae7665dcc1&numOfRows=10&pageNo=1&bidNtceNo=R26BK01442144
+--- OP: getBidPblancListInfoThng Status: 404
+
+Testing URL: https://apis.data.go.kr/1230000/ad/BidPublicInfoService/getBidPblancListInfoServc?serviceKey=dc4dcd109cd8f3fe15c7b976d4822ceff403390d99801dce9bf43aae7665dcc1&numOfRows=10&pageNo=1&bidNtceNo=R26BK01442144
+--- OP: getBidPblancListInfoServc Status: 404
+
+Testing URL: https://apis.data.go.kr/1230000/ad/BidPublicInfoService/getBidPblancListInfoCnst?serviceKey=dc4dcd109cd8f3fe15c7b976d4822ceff403390d99801dce9bf43aae7665dcc1&numOfRows=10&pageNo=1&bidNtceNo=R26BK01442144
+--- OP: getBidPblancListInfoCnst Status: 404
+API not found
+
+Testing URL: https://apis.data.go.kr/1230000/ad/BidPublicInfoService/getBidPblancListInfoThng02?serviceKey=dc4dcd109cd8f3fe15c7b976d4822ceff403390d99801dce9bf43aae7665dcc1&numOfRows=10&pageNo=1&bidNtceNo=R26BK01442144
+--- OP: getBidPblancListInfoThng02 Status: 404
+API not found
+
+Testing URL: https://apis.data.go.kr/1230000/ad/BidPublicInfoService/getBidPblancListInfoServc02?serviceKey=dc4dcd109cd8f3fe15c7b976d4822ceff403390d99801dce9bf43aae7665dcc1&numOfRows=10&pageNo=1&bidNtceNo=R26BK01442144
+--- OP: getBidPblancListInfoServc02 Status: 404
+API not found
+
+Testing URL: https://apis.data.go.kr/1230000/ad/BidPublicInfoService/getBidPblancListInfoCnst02?serviceKey=dc4dcd109cd8f3fe15c7b976d4822ceff403390d99801dce9bf43aae7665dcc1&numOfRows=10&pageNo=1&bidNtceNo=R26BK01442144
+--- OP: getBidPblancListInfoCnst02 Status: 404
+API not found
+

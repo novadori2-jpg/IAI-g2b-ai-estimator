@@ -1,0 +1,19 @@
+﻿Searching range: 202603110914 ~ 202604090914
+FOUND IT!
+<response>
+  <header>
+    <resultCode>00</resultCode>
+    <resultMsg>?뺤긽</resultMsg>
+  </header>
+  <body>
+    <items>
+      <item>
+        <bidNtceNo>R26BK01375615</bidNtceNo>
+        <bidNtceOrd>000</bidNtceOrd>
+        <reNtceYn>N</reNtceYn>
+        <rgstTyNm>議곕떖泥??먮뒗 ?섎씪?ν꽣 ?먯껜 怨듦퀬嫄?/rgstTyNm>
+        <ntceKindNm>?깅줉怨듦퀬</ntceKindNm>
+        <intrbidYn>N</intrbidYn>
+        <bidNtceDt>2026-03-11 09:14:40</bidNtceDt>
+        <refNo>?댁쁺吏?먭낵-2896??/refNo>
+        <bidNtceNm>援?┰?앹빟?먯썝愿 ?쒖＜?쇳꽣 ?꾩뿴????앹빟?먯썝 ?뺣낫 諛??꾩엯</b

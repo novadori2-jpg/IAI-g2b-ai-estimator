@@ -1,0 +1,8 @@
+﻿Testing URL: https://apis.data.go.kr/1230000/BidPublicInfoService05/getBidPblancListInfoThng02?serviceKey=dc4dcd109cd8f3fe15c7b976d4822ceff403390d99801dce9bf43aae7665dcc1&numOfRows=1&pageNo=1&bidNtceNo=R26BK01442144&inqryDiv=1&inqryBgnDt=202401010000&inqryEndDt=202412312359
+--- Status 05: 500
+Unexpected errors
+
+Testing URL: https://apis.data.go.kr/1230000/BidPublicInfoService/getBidPblancListInfoThng?serviceKey=dc4dcd109cd8f3fe15c7b976d4822ceff403390d99801dce9bf43aae7665dcc1&numOfRows=1&pageNo=1&inqryDiv=1&inqryBgnDt=202401010000&inqryEndDt=202412312359
+--- Status Default: 500
+Unexpected errors
+

@@ -1,0 +1,6 @@
+﻿<nkoneps.com.response.ResponseError>
+  <header>
+    <resultCode>08</resultCode>
+    <resultMsg>?꾩닔媛??낅젰 ?먮윭</resultMsg>
+  </header>
+</nkoneps.com.response.ResponseError>

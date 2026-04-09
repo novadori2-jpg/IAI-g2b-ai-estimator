@@ -1,0 +1,17 @@
+﻿Result: <response>
+  <header>
+    <resultCode>00</resultCode>
+    <resultMsg>?뺤긽</resultMsg>
+  </header>
+  <body>
+    <items>
+      <item>
+        <bidNtceNo>20231245864</bidNtceNo>
+        <bidNtceOrd>000</bidNtceOrd>
+        <reNtceYn>N</reNtceYn>
+        <rgstTyNm>議곕떖泥??먮뒗 ?섎씪?ν꽣 ?먯껜 怨듦퀬嫄?/rgstTyNm>
+        <ntceKindNm>?깅줉怨듦퀬</ntceKindNm>
+        <intrbidYn>N</intrbidYn>
+        <bidNtceDt>2024-01-02 08:04:13</bidNtceDt>
+        <refNo>?꾨씪?⑤룄怨좏씎援먯쑁吏?먯껌 ??023-230??/refNo>
+        <bidNtceNm>2024?숇뀈???띿큿-?꾩꽌吏??諛⑷낵?꾪븰援?吏??
